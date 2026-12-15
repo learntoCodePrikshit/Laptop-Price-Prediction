@@ -2,4 +2,3 @@ Scikit-learn== 1.10.0
 NumPy== 2.5.5
 Pandas==3.1.2
 Joblib== 1.6.0
-Python== 3.13.9 (tags/v3.13.9:8183fa5, Oct 14 2025, 14:09:13) [MSC v.1944 64 bit (AMD64)]
